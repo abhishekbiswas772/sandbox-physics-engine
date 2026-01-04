@@ -46,8 +46,8 @@ class Vector2D:
         return self
     
     def __imul__(self, scaler: float) -> "Vector2D":
-        self.x += scaler
-        self.y += scaler
+        self.x *= scaler
+        self.y *= scaler
         return self
     
 
@@ -59,7 +59,7 @@ class Vector2D:
         return self
 
     def __eq__(self, other : "Vector2D") -> bool:
-        if not isinstance(other, "Vector2D"):
+        if not isinstance(other, Vector2D):
             return False
         result = np.isclose(self.x, other.x, rtol=1e-9) and np.isclose(self.y, other.y, rtol=1e-9)
         return bool(result)
