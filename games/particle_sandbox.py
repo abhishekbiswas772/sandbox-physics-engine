@@ -18,6 +18,10 @@ Controls:
 import math
 import random
 import sys
+import os
+
+# Add parent directory to path to allow imports from core
+sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 try:
     import pygame
