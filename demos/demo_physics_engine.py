@@ -31,12 +31,17 @@ except ImportError:
     print("Pygame is required for this demo. Install with: pip install pygame")
     sys.exit(1)
 
+import os
+sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
+
 from core.vectors.vector_2d import Vector2D
 from core.particle.particle import Particle2D
 from core.forces.forces import (
     Gravity2D, Drag2D, ForceRegistry2D
 )
 from core.world.world import PhysicsWorld2D
+
 
 
 # ===== Constants =====
